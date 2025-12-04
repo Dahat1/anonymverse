@@ -1,0 +1,3152 @@
+[
+  {
+    "telegramId": "2064110763",
+    "points": 4250,
+    "lastClaimed": 1725219428975,
+    "nextClaim": 1725248228975,
+    "referrals": [
+      "676790053",
+      "6985131526"
+    ],
+    "referredBy": "",
+    "username": "Çitos",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_11.jpg",
+    "referralPoints": 250
+  },
+  {
+    "telegramId": "7027221955",
+    "points": 30,
+    "lastClaimed": 1723629252883,
+    "nextClaim": 1723658052883,
+    "referrals": [
+      "1418303626"
+    ],
+    "referredBy": "",
+    "username": "AnonymVerse Dev",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_12.jpg"
+  },
+  {
+    "telegramId": "7147902570",
+    "points": 11000,
+    "lastClaimed": 1724269582419,
+    "nextClaim": 1724298382419,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Duygu"
+  },
+  {
+    "telegramId": "1549562604",
+    "points": 9000,
+    "lastClaimed": 1723456024464,
+    "nextClaim": 1723484824464,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Ozlm",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_139.jpg"
+  },
+  {
+    "telegramId": "5390487620",
+    "points": 6212,
+    "lastClaimed": 1723772544492,
+    "nextClaim": 1723801344492,
+    "referrals": [
+      "6899908386"
+    ],
+    "referredBy": "",
+    "username": "Özgür",
+    "referralPoints": 50
+  },
+  {
+    "telegramId": "1418303626",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "7027221955",
+    "username": "Fastlink"
+  },
+  {
+    "telegramId": "384400162",
+    "points": 14650,
+    "lastClaimed": 1725397535207,
+    "nextClaim": 1725426335207,
+    "referrals": [
+      "275809507",
+      "5081174437",
+      "1130003655",
+      "1677419962",
+      "5679393598"
+    ],
+    "referredBy": "",
+    "username": "Pshtywan Harki",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_13.jpg",
+    "referralPoints": 1000
+  },
+  {
+    "telegramId": "275809507",
+    "points": 2000,
+    "lastClaimed": 1724162948357,
+    "nextClaim": 1724191748357,
+    "referrals": [],
+    "referredBy": "384400162",
+    "username": "Karzan",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_14.jpg"
+  },
+  {
+    "telegramId": "1228930349",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Muhammad Yousif",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_15.jpg"
+  },
+  {
+    "telegramId": "5081174437",
+    "points": 13600,
+    "lastClaimed": 1723984764848,
+    "nextClaim": 1724013564848,
+    "referrals": [
+      "6987863755",
+      "1690645532",
+      "2038591745",
+      "5852182927"
+    ],
+    "referredBy": "384400162",
+    "username": "Farhad Shawkat",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_16.jpg",
+    "referralPoints": 100
+  },
+  {
+    "telegramId": "1130003655",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "384400162",
+    "username": "SHALAW MALAKY",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_17.jpg"
+  },
+  {
+    "telegramId": "1677419962",
+    "points": 11100,
+    "lastClaimed": 1725714875730,
+    "nextClaim": 1725743675730,
+    "referrals": [
+      "6654776324",
+      "1273480380"
+    ],
+    "referredBy": "384400162",
+    "username": "danor harki",
+    "referralPoints": 100
+  },
+  {
+    "telegramId": "6654776324",
+    "points": 500,
+    "lastClaimed": 1721913245604,
+    "nextClaim": 1721942045604,
+    "referrals": [],
+    "referredBy": "1677419962",
+    "username": "عبيدالله عبدالله",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_18.jpg"
+  },
+  {
+    "telegramId": "1273480380",
+    "points": 500,
+    "lastClaimed": 1721916788503,
+    "nextClaim": 1721945588503,
+    "referrals": [],
+    "referredBy": "1677419962",
+    "username": "shex__halgurd Halgurd",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_19.jpg"
+  },
+  {
+    "telegramId": "6987863755",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "5081174437",
+    "username": "Zedan Harki Harki"
+  },
+  {
+    "telegramId": "1690645532",
+    "points": 500,
+    "lastClaimed": 1722468257649,
+    "nextClaim": 1722497057649,
+    "referrals": [],
+    "referredBy": "5081174437",
+    "username": "𝐌.𝐇.𝐈_𝐑𝐞𝐤𝐚𝐧𝐢",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_20.jpg"
+  },
+  {
+    "telegramId": "2038591745",
+    "points": 6500,
+    "lastClaimed": 1722595273693,
+    "nextClaim": 1722624073693,
+    "referrals": [],
+    "referredBy": "5081174437",
+    "username": "Frdos Salam",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_21.jpg"
+  },
+  {
+    "telegramId": "676790053",
+    "points": 2000,
+    "lastClaimed": 1722630230343,
+    "nextClaim": 1722659030343,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Dahat"
+  },
+  {
+    "telegramId": "935948355",
+    "points": 7000,
+    "lastClaimed": 1725447771377,
+    "nextClaim": 1725476571377,
+    "referrals": [],
+    "referredBy": "",
+    "username": "𝙳𝙼𝙹",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_22.jpg"
+  },
+  {
+    "telegramId": "229337747",
+    "points": 500,
+    "lastClaimed": 1722632021008,
+    "nextClaim": 1722660821008,
+    "referrals": [],
+    "referredBy": "",
+    "username": "𝒴𝑜𝓈𝒻 𝓂𝒶𝒽𝒹𝒾",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_23.jpg"
+  },
+  {
+    "telegramId": "6705878804",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Mr. W",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_24.jpg"
+  },
+  {
+    "telegramId": "544353736",
+    "points": 72900,
+    "lastClaimed": 1723505622564,
+    "nextClaim": 1723534422564,
+    "referrals": [
+      "6732319080",
+      "1167125072",
+      "1036580811",
+      "5007829600",
+      "2116864358",
+      "215730097",
+      "916152505",
+      "1781537958",
+      "6303629124",
+      "1266526983",
+      "1510526654",
+      "1287869427",
+      "7128255786",
+      "1549716302",
+      "6178888920",
+      "1781537532",
+      "6326846256",
+      "1083690240",
+      "7354992624",
+      "996820802",
+      "6707340778",
+      "5964940189",
+      "5266610530",
+      "1449432288",
+      "1037707901",
+      "883519612",
+      "5399822905",
+      "970625994",
+      "1743031094",
+      "7000933548",
+      "1126569345",
+      "1656130205",
+      "1261492987",
+      "978610916",
+      "1585330541",
+      "560389277",
+      "846115362",
+      "1075155043",
+      "5750732888",
+      "6471660777",
+      "6007958096",
+      "1553146525",
+      "2022679201",
+      "7075367197",
+      "2062144524",
+      "1096500459",
+      "6443655345",
+      "1109642665",
+      "1906817950",
+      "751400004",
+      "1386788745",
+      "1779796003",
+      "804428982",
+      "1083317902",
+      "5209484985",
+      "6777485244",
+      "2002449817",
+      "7065228435",
+      "997781135",
+      "1074746865",
+      "1066493797",
+      "1344743439",
+      "7459384354",
+      "500005848",
+      "1656308380",
+      "1060942465",
+      "1689650102",
+      "5942618405",
+      "6461605180",
+      "7106792994",
+      "5228664616",
+      "667319433",
+      "1151751081",
+      "1542699620",
+      "963775730",
+      "6596867760",
+      "7227599980",
+      "700497683",
+      "1504248772",
+      "1181139773",
+      "959579508",
+      "5896111185",
+      "1106584001",
+      "439780245",
+      "1301187446",
+      "1004243055",
+      "5677693216",
+      "5155085960",
+      "6660766032",
+      "741724321",
+      "1524810861",
+      "6414522683",
+      "1102412058",
+      "1979926099",
+      "1434978403",
+      "5382043373",
+      "6518918739",
+      "7121963501",
+      "5704954349",
+      "1546678789",
+      "6066950829",
+      "6802676025",
+      "6482485995",
+      "5630198535",
+      "1033253175",
+      "6259771670",
+      "786246516",
+      "1177283586",
+      "1003828591",
+      "5886125542",
+      "6122225073",
+      "1075488185",
+      "1853567263",
+      "6623710875",
+      "6850268188",
+      "5652211519",
+      "1144307438",
+      "1224322322",
+      "5957346072",
+      "7236575303",
+      "1237695195",
+      "6381094285",
+      "1261889155",
+      "5065667013",
+      "5610877326",
+      "6914461683",
+      "1328742930",
+      "1675221492",
+      "7297885391",
+      "1454827437",
+      "6218268971",
+      "1143470389",
+      "714464029",
+      "2027144698",
+      "843864186",
+      "6832215494",
+      "1406125197",
+      "5797789213",
+      "999386233",
+      "1817355873",
+      "914795796",
+      "1083866625",
+      "756253726",
+      "6315567846",
+      "6909310301",
+      "1291466632",
+      "5568208657",
+      "5984897631",
+      "1261081848",
+      "890771193",
+      "2129886251",
+      "7144831198",
+      "1411971331",
+      "5554482429",
+      "1005119947",
+      "6421343161",
+      "965550235",
+      "5974712328",
+      "1941765488",
+      "1181758050",
+      "845585920",
+      "514600608",
+      "5430535345",
+      "1078000492"
+    ],
+    "referredBy": "",
+    "username": "⚡️Ercenk | AirdropTürkiye",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_25.jpg",
+    "referralPoints": 46400
+  },
+  {
+    "telegramId": "5251249142",
+    "points": 500,
+    "lastClaimed": 1722650671891,
+    "nextClaim": 1722679471891,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Lucky"
+  },
+  {
+    "telegramId": "746121983",
+    "points": 5000,
+    "lastClaimed": 1722772610595,
+    "nextClaim": 1722801410595,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Hüseyin🔺",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_26.jpg"
+  },
+  {
+    "telegramId": "2098288538",
+    "points": 7500,
+    "lastClaimed": 1724467745149,
+    "nextClaim": 1724496545149,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Hakan",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_27.jpg"
+  },
+  {
+    "telegramId": "6188883210",
+    "points": 6000,
+    "lastClaimed": 1723458912358,
+    "nextClaim": 1723487712358,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Oğuz Kağan"
+  },
+  {
+    "telegramId": "1588704741",
+    "points": 500,
+    "lastClaimed": 1722772720155,
+    "nextClaim": 1722801520155,
+    "referrals": [],
+    "referredBy": "",
+    "username": "recep"
+  },
+  {
+    "telegramId": "6960746572",
+    "points": 5000,
+    "lastClaimed": 1722773065865,
+    "nextClaim": 1722801865865,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Sahra"
+  },
+  {
+    "telegramId": "7453687956",
+    "points": 500,
+    "lastClaimed": 1722773129356,
+    "nextClaim": 1722801929356,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Fenerbahçe"
+  },
+  {
+    "telegramId": "1906685999",
+    "points": 500,
+    "lastClaimed": 1722773171294,
+    "nextClaim": 1722801971294,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Gökhan"
+  },
+  {
+    "telegramId": "6561805950",
+    "points": 5500,
+    "lastClaimed": 1722872125311,
+    "nextClaim": 1722900925311,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Mehmet"
+  },
+  {
+    "telegramId": "5972381226",
+    "points": 2000,
+    "lastClaimed": 1722773434454,
+    "nextClaim": 1722802234454,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Ayaz 💛 Kripto Master /Luboscreator",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_28.jpg"
+  },
+  {
+    "telegramId": "495411371",
+    "points": 2000,
+    "lastClaimed": 1722778281239,
+    "nextClaim": 1722807081239,
+    "referrals": [],
+    "referredBy": "",
+    "username": "ilkor 🦴"
+  },
+  {
+    "telegramId": "1507591801",
+    "points": 20000,
+    "lastClaimed": 1725050160512,
+    "nextClaim": 1725078960512,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Ncmkcr"
+  },
+  {
+    "telegramId": "767027120",
+    "points": 47700,
+    "lastClaimed": 1725726747549,
+    "nextClaim": 1725755547549,
+    "referrals": [
+      "6899908386",
+      "416771253",
+      "6085145304",
+      "972099514",
+      "1977055730",
+      "1964037165",
+      "1130546329",
+      "1320460060",
+      "5566903943",
+      "5854077273",
+      "5879629788"
+    ],
+    "referredBy": "",
+    "username": "Bell 🦴",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_29.jpg",
+    "referralPoints": 8200
+  },
+  {
+    "telegramId": "5565710973",
+    "points": 11050,
+    "lastClaimed": 1724097629291,
+    "nextClaim": 1724126429291,
+    "referrals": [
+      "5942941369"
+    ],
+    "referredBy": "",
+    "username": "zeyn 26 🦴",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_30.jpg",
+    "referralPoints": 50
+  },
+  {
+    "telegramId": "7311866732",
+    "points": 500,
+    "lastClaimed": 1722787286876,
+    "nextClaim": 1722816086876,
+    "referrals": [],
+    "referredBy": "",
+    "username": "..."
+  },
+  {
+    "telegramId": "6985131526",
+    "points": 1500,
+    "lastClaimed": 1723153248256,
+    "nextClaim": 1723182048256,
+    "referrals": [],
+    "referredBy": "2064110763",
+    "username": "Bzhar baRzanii",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_31.jpg"
+  },
+  {
+    "telegramId": "5942941369",
+    "points": 500,
+    "lastClaimed": 1722803824305,
+    "nextClaim": 1722832624305,
+    "referrals": [],
+    "referredBy": "5565710973",
+    "username": "Hamdi İnci"
+  },
+  {
+    "telegramId": "6732319080",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "🫡"
+  },
+  {
+    "telegramId": "6473289278",
+    "points": 13500,
+    "lastClaimed": 1725634720939,
+    "nextClaim": 1725663520939,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Derya Y. 🦴"
+  },
+  {
+    "telegramId": "1167125072",
+    "points": 7000,
+    "lastClaimed": 1724453074526,
+    "nextClaim": 1724481874526,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Samet Murat T.",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_32.jpg"
+  },
+  {
+    "telegramId": "1036580811",
+    "points": 3500,
+    "lastClaimed": 1722870141116,
+    "nextClaim": 1722898941116,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "ibrahim ALPASLAN"
+  },
+  {
+    "telegramId": "5007829600",
+    "points": 5000,
+    "lastClaimed": 1722870220585,
+    "nextClaim": 1722899020585,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Umut Uygun",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_33.jpg"
+  },
+  {
+    "telegramId": "5407835319",
+    "points": 36000,
+    "lastClaimed": 1725696811154,
+    "nextClaim": 1725725611154,
+    "referrals": [],
+    "referredBy": "",
+    "username": "İstiklal ŞAHİN"
+  },
+  {
+    "telegramId": "2116864358",
+    "points": 9300,
+    "lastClaimed": 1722960719526,
+    "nextClaim": 1722989519526,
+    "referrals": [
+      "1572506806",
+      "1136172638",
+      "972056559",
+      "822594297",
+      "6255070905",
+      "926076002",
+      "5248535851",
+      "1500129873"
+    ],
+    "referredBy": "544353736",
+    "username": "Gladyus",
+    "referralPoints": 2800
+  },
+  {
+    "telegramId": "5500479552",
+    "points": 500,
+    "lastClaimed": 1722870200801,
+    "nextClaim": 1722899000801,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Bünyamin 🦴 Yusuf"
+  },
+  {
+    "telegramId": "215730097",
+    "points": 3500,
+    "lastClaimed": 1722870182403,
+    "nextClaim": 1722898982403,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "yaser ham"
+  },
+  {
+    "telegramId": "916152505",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "R0NNIE",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_34.jpg"
+  },
+  {
+    "telegramId": "5424992976",
+    "points": 2000,
+    "lastClaimed": 1722870196627,
+    "nextClaim": 1722898996627,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Onur",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_35.jpg"
+  },
+  {
+    "telegramId": "1781537958",
+    "points": 3500,
+    "lastClaimed": 1722870196238,
+    "nextClaim": 1722898996238,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "TiMEOUT",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_36.jpg"
+  },
+  {
+    "telegramId": "6303629124",
+    "points": 4000,
+    "lastClaimed": 1723757067358,
+    "nextClaim": 1723785867358,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Ercan",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_37.jpg"
+  },
+  {
+    "telegramId": "1266526983",
+    "points": 5500,
+    "lastClaimed": 1722913883791,
+    "nextClaim": 1722942683791,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "~BLACKSMİTH~"
+  },
+  {
+    "telegramId": "1510526654",
+    "points": 9500,
+    "lastClaimed": 1724839717381,
+    "nextClaim": 1724868517381,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Oğuzhan Demir 🦴",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_39.jpg"
+  },
+  {
+    "telegramId": "1287869427",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "No Name No Surname"
+  },
+  {
+    "telegramId": "7128255786",
+    "points": 26100,
+    "lastClaimed": 1725713985532,
+    "nextClaim": 1725742785532,
+    "referrals": [
+      "1346774472"
+    ],
+    "referredBy": "544353736",
+    "username": "Ali Osman Göktürk",
+    "referralPoints": 100
+  },
+  {
+    "telegramId": "1549716302",
+    "points": 500,
+    "lastClaimed": 1722870243551,
+    "nextClaim": 1722899043551,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "G A L A | 𝐀𝐊",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_40.jpg"
+  },
+  {
+    "telegramId": "6178888920",
+    "points": 9500,
+    "lastClaimed": 1724278147253,
+    "nextClaim": 1724306947253,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Popescu",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_41.jpg"
+  },
+  {
+    "telegramId": "1781537532",
+    "points": 3500,
+    "lastClaimed": 1722870350539,
+    "nextClaim": 1722899150539,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Yusuf",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_42.jpg"
+  },
+  {
+    "telegramId": "6326846256",
+    "points": 500,
+    "lastClaimed": 1722870256494,
+    "nextClaim": 1722899056494,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Mikail Kılıç"
+  },
+  {
+    "telegramId": "1083690240",
+    "points": 3500,
+    "lastClaimed": 1722870269093,
+    "nextClaim": 1722899069093,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "🦴 tamoru",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_43.jpg"
+  },
+  {
+    "telegramId": "971092931",
+    "points": 4500,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Emre Enes Karataş",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_44.jpg"
+  },
+  {
+    "telegramId": "7354992624",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Eyyüp"
+  },
+  {
+    "telegramId": "996820802",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Mustafa Pekdas"
+  },
+  {
+    "telegramId": "5113362223",
+    "points": 7500,
+    "lastClaimed": 1723103088440,
+    "nextClaim": 1723131888440,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Bordomavi🦴"
+  },
+  {
+    "telegramId": "6707340778",
+    "points": 15400,
+    "lastClaimed": 1724846251479,
+    "nextClaim": 1724875051479,
+    "referrals": [
+      "5867172239"
+    ],
+    "referredBy": "544353736",
+    "username": "Berat🦴 Dabancı",
+    "referralPoints": 900
+  },
+  {
+    "telegramId": "5964940189",
+    "points": 1000,
+    "lastClaimed": 1722929624331,
+    "nextClaim": 1722958424331,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Recep C"
+  },
+  {
+    "telegramId": "5266610530",
+    "points": 5000,
+    "lastClaimed": 1722870431401,
+    "nextClaim": 1722899231401,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Trade Costa",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_45.jpg"
+  },
+  {
+    "telegramId": "1449432288",
+    "points": 5000,
+    "lastClaimed": 1722870466657,
+    "nextClaim": 1722899266657,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Yunusss"
+  },
+  {
+    "telegramId": "1037707901",
+    "points": 3500,
+    "lastClaimed": 1722870480800,
+    "nextClaim": 1722899280800,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Hamza"
+  },
+  {
+    "telegramId": "883519612",
+    "points": 500,
+    "lastClaimed": 1722870505796,
+    "nextClaim": 1722899305796,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "hesen hesen",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_46.jpg"
+  },
+  {
+    "telegramId": "5399822905",
+    "points": 2000,
+    "lastClaimed": 1722870518239,
+    "nextClaim": 1722899318239,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Yakup"
+  },
+  {
+    "telegramId": "970625994",
+    "points": 500,
+    "lastClaimed": 1722870603424,
+    "nextClaim": 1722899403424,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Ali Candan"
+  },
+  {
+    "telegramId": "1743031094",
+    "points": 3500,
+    "lastClaimed": 1722870657069,
+    "nextClaim": 1722899457069,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "JON Snow",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_47.jpg"
+  },
+  {
+    "telegramId": "7000933548",
+    "points": 5500,
+    "lastClaimed": 1722943850982,
+    "nextClaim": 1722972650982,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "HK 🦴 .",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_48.jpg"
+  },
+  {
+    "telegramId": "5867172239",
+    "points": 13500,
+    "lastClaimed": 1725557433223,
+    "nextClaim": 1725586233223,
+    "referrals": [],
+    "referredBy": "6707340778",
+    "username": "Tuna",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_49.jpg"
+  },
+  {
+    "telegramId": "1126569345",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "i so🦴",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_50.jpg"
+  },
+  {
+    "telegramId": "1158068809",
+    "points": 500,
+    "lastClaimed": 1722870740269,
+    "nextClaim": 1722899540269,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Kerim",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_51.jpg"
+  },
+  {
+    "telegramId": "1656130205",
+    "points": 1000,
+    "lastClaimed": 1723751284566,
+    "nextClaim": 1723780084566,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "DAMASCUS",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_52.jpg"
+  },
+  {
+    "telegramId": "1261492987",
+    "points": 12500,
+    "lastClaimed": 1723751802905,
+    "nextClaim": 1723780602905,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Manuworld"
+  },
+  {
+    "telegramId": "1572506806",
+    "points": 5500,
+    "lastClaimed": 1722930508249,
+    "nextClaim": 1722959308249,
+    "referrals": [],
+    "referredBy": "2116864358",
+    "username": "𝐃𝐚𝐫𝐤𝐬𝐢𝐝𝐞 🦴 🦋⃤",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_53.jpg"
+  },
+  {
+    "telegramId": "978610916",
+    "points": 10000,
+    "lastClaimed": 1723602714796,
+    "nextClaim": 1723631514796,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "hsn",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_54.jpg"
+  },
+  {
+    "telegramId": "1585330541",
+    "points": 5000,
+    "lastClaimed": 1722870931205,
+    "nextClaim": 1722899731205,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Mustafa Güney",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_55.jpg"
+  },
+  {
+    "telegramId": "5693229286",
+    "points": 1000,
+    "lastClaimed": 1722904219092,
+    "nextClaim": 1722933019092,
+    "referrals": [],
+    "referredBy": "",
+    "username": "ㅤㅤ ㅤㅤㅤㅤㅤ"
+  },
+  {
+    "telegramId": "560389277",
+    "points": 28050,
+    "lastClaimed": 1725690886193,
+    "nextClaim": 1725719686193,
+    "referrals": [
+      "7154726254",
+      "7194094289"
+    ],
+    "referredBy": "544353736",
+    "username": "Blizzard",
+    "referralPoints": 50
+  },
+  {
+    "telegramId": "846115362",
+    "points": 3500,
+    "lastClaimed": 1722870925850,
+    "nextClaim": 1722899725850,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Berke Toprak"
+  },
+  {
+    "telegramId": "1075155043",
+    "points": 6500,
+    "lastClaimed": 1724516507607,
+    "nextClaim": 1724545307607,
+    "referrals": [
+      "2083145373"
+    ],
+    "referredBy": "544353736",
+    "username": "Xrpc müptezeli 🦴"
+  },
+  {
+    "telegramId": "5750732888",
+    "points": 500,
+    "lastClaimed": 1722871009308,
+    "nextClaim": 1722899809308,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "MAKKY",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_56.jpg"
+  },
+  {
+    "telegramId": "1136172638",
+    "points": 5000,
+    "lastClaimed": 1722871288877,
+    "nextClaim": 1722900088877,
+    "referrals": [],
+    "referredBy": "2116864358",
+    "username": "Mikail"
+  },
+  {
+    "telegramId": "6471660777",
+    "points": 500,
+    "lastClaimed": 1722871384108,
+    "nextClaim": 1722900184108,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Damla"
+  },
+  {
+    "telegramId": "6007958096",
+    "points": 500,
+    "lastClaimed": 1722871393179,
+    "nextClaim": 1722900193179,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "İsmail Başkan"
+  },
+  {
+    "telegramId": "1553146525",
+    "points": 3500,
+    "lastClaimed": 1722871421812,
+    "nextClaim": 1722900221812,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "S. Erkan",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_57.jpg"
+  },
+  {
+    "telegramId": "2022679201",
+    "points": 5000,
+    "lastClaimed": 1722871662066,
+    "nextClaim": 1722900462066,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "şafak",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_58.jpg"
+  },
+  {
+    "telegramId": "7075367197",
+    "points": 5000,
+    "lastClaimed": 1722871792062,
+    "nextClaim": 1722900592062,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Muammer"
+  },
+  {
+    "telegramId": "2062144524",
+    "points": 5000,
+    "lastClaimed": 1722871868480,
+    "nextClaim": 1722900668480,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Sinan"
+  },
+  {
+    "telegramId": "1096500459",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Süleyman Yakşi",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_59.jpg"
+  },
+  {
+    "telegramId": "7154726254",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "560389277",
+    "username": "Berre Kil"
+  },
+  {
+    "telegramId": "6443655345",
+    "points": 5000,
+    "lastClaimed": 1723050200856,
+    "nextClaim": 1723079000856,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "77186"
+  },
+  {
+    "telegramId": "1109642665",
+    "points": 1000,
+    "lastClaimed": 1722956984542,
+    "nextClaim": 1722985784542,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "ishak"
+  },
+  {
+    "telegramId": "1906817950",
+    "points": 20000,
+    "lastClaimed": 1724136054892,
+    "nextClaim": 1724164854892,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Servel .S",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_60.jpg"
+  },
+  {
+    "telegramId": "751400004",
+    "points": 500,
+    "lastClaimed": 1722872218284,
+    "nextClaim": 1722901018284,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "The Bat",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_61.jpg"
+  },
+  {
+    "telegramId": "1386788745",
+    "points": 500,
+    "lastClaimed": 1722872255836,
+    "nextClaim": 1722901055836,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Cpt Soap Mactavish",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_62.jpg"
+  },
+  {
+    "telegramId": "1172870433",
+    "points": 500,
+    "lastClaimed": 1722872366826,
+    "nextClaim": 1722901166826,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Enes"
+  },
+  {
+    "telegramId": "1779796003",
+    "points": 7650,
+    "lastClaimed": 1724741734046,
+    "nextClaim": 1724770534046,
+    "referrals": [
+      "6131994494",
+      "1780102908",
+      "1564116659",
+      "1538819609",
+      "7494574918",
+      "1758915209"
+    ],
+    "referredBy": "544353736",
+    "username": "Emrullah Köseoğlu",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_63.jpg",
+    "referralPoints": 650
+  },
+  {
+    "telegramId": "804428982",
+    "points": 20500,
+    "lastClaimed": 1725739231677,
+    "nextClaim": 1725768031677,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "BLACK STAR"
+  },
+  {
+    "telegramId": "1083317902",
+    "points": 2000,
+    "lastClaimed": 1722879396187,
+    "nextClaim": 1722908196187,
+    "referrals": [
+      "1683462727"
+    ],
+    "referredBy": "544353736",
+    "username": "alihan",
+    "referralPoints": 1500
+  },
+  {
+    "telegramId": "5209484985",
+    "points": 29500,
+    "lastClaimed": 1725724939308,
+    "nextClaim": 1725753739308,
+    "referrals": [
+      "6190741727"
+    ],
+    "referredBy": "544353736",
+    "username": "Mustafa Serkan YALÇINKAYA"
+  },
+  {
+    "telegramId": "6777485244",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": ". ."
+  },
+  {
+    "telegramId": "2002449817",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Tarkan Altarınoğlu"
+  },
+  {
+    "telegramId": "7065228435",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "cemal"
+  },
+  {
+    "telegramId": "6131994494",
+    "points": 4000,
+    "lastClaimed": 1723840578280,
+    "nextClaim": 1723869378280,
+    "referrals": [],
+    "referredBy": "1779796003",
+    "username": "Selim Ali"
+  },
+  {
+    "telegramId": "997781135",
+    "points": 2000,
+    "lastClaimed": 1722873396599,
+    "nextClaim": 1722902196599,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Ahmet Can Ateş",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_64.jpg"
+  },
+  {
+    "telegramId": "1074746865",
+    "points": 6300,
+    "lastClaimed": 1724327893065,
+    "nextClaim": 1724356693065,
+    "referrals": [
+      "1120491887"
+    ],
+    "referredBy": "544353736",
+    "username": "MaskeliBravs 🦴",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_65.jpg",
+    "referralPoints": 1300
+  },
+  {
+    "telegramId": "1066493797",
+    "points": 500,
+    "lastClaimed": 1722873513495,
+    "nextClaim": 1722902313495,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Sinan Baran"
+  },
+  {
+    "telegramId": "1344743439",
+    "points": 6500,
+    "lastClaimed": 1723459503742,
+    "nextClaim": 1723488303742,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Cihan Reis"
+  },
+  {
+    "telegramId": "7459384354",
+    "points": 1000,
+    "lastClaimed": 1724744109866,
+    "nextClaim": 1724772909866,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Babayeff",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_66.jpg"
+  },
+  {
+    "telegramId": "500005848",
+    "points": 5000,
+    "lastClaimed": 1722873792968,
+    "nextClaim": 1722902592968,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Ramazan Bayram",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_67.jpg"
+  },
+  {
+    "telegramId": "1656308380",
+    "points": 4500,
+    "lastClaimed": 1723402843117,
+    "nextClaim": 1723431643117,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Rahman Namlı 🦴"
+  },
+  {
+    "telegramId": "1060942465",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Semih"
+  },
+  {
+    "telegramId": "6899908386",
+    "points": 1000,
+    "lastClaimed": 1722941343367,
+    "nextClaim": 1722970143367,
+    "referrals": [],
+    "referredBy": "767027120",
+    "username": "Drazl"
+  },
+  {
+    "telegramId": "1689650102",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "F4T!H",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_69.jpg"
+  },
+  {
+    "telegramId": "5942618405",
+    "points": 24000,
+    "lastClaimed": 1725732236875,
+    "nextClaim": 1725761036875,
+    "referrals": [
+      "6323862430",
+      "7411028632",
+      "7467265664",
+      "7199690841",
+      "6493455423"
+    ],
+    "referredBy": "544353736",
+    "username": "🦴",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_70.jpg",
+    "referralPoints": 2500
+  },
+  {
+    "telegramId": "6461605180",
+    "points": 5000,
+    "lastClaimed": 1722874645585,
+    "nextClaim": 1722903445585,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Hakan",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_71.jpg"
+  },
+  {
+    "telegramId": "7106792994",
+    "points": 1500,
+    "lastClaimed": 1723041581525,
+    "nextClaim": 1723070381525,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "beyza",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_72.jpg"
+  },
+  {
+    "telegramId": "5228664616",
+    "points": 5000,
+    "lastClaimed": 1724099739435,
+    "nextClaim": 1724128539435,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "ramazan fidan",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_73.jpg"
+  },
+  {
+    "telegramId": "6323862430",
+    "points": 27000,
+    "lastClaimed": 1725729500572,
+    "nextClaim": 1725758300572,
+    "referrals": [],
+    "referredBy": "5942618405",
+    "username": "Tuncay Çoban"
+  },
+  {
+    "telegramId": "667319433",
+    "points": 15000,
+    "lastClaimed": 1725398148605,
+    "nextClaim": 1725426948605,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "emin kör",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_138.jpg"
+  },
+  {
+    "telegramId": "1151751081",
+    "points": 5000,
+    "lastClaimed": 1722875329577,
+    "nextClaim": 1722904129577,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "fefne fefne",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_74.jpg"
+  },
+  {
+    "telegramId": "6686991595",
+    "points": 4500,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Hüseyin"
+  },
+  {
+    "telegramId": "1542699620",
+    "points": 3000,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Yılmaz Tanış",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_75.jpg"
+  },
+  {
+    "telegramId": "1780102908",
+    "points": 3500,
+    "lastClaimed": 1722876441396,
+    "nextClaim": 1722905241396,
+    "referrals": [],
+    "referredBy": "1779796003",
+    "username": "Gökhan",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_76.jpg"
+  },
+  {
+    "telegramId": "6982392853",
+    "points": 500,
+    "lastClaimed": 1722876754479,
+    "nextClaim": 1722905554479,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Semih Akdeniz"
+  },
+  {
+    "telegramId": "963775730",
+    "points": 5000,
+    "lastClaimed": 1722877313180,
+    "nextClaim": 1722906113180,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Sinan Kaya"
+  },
+  {
+    "telegramId": "1564116659",
+    "points": 4000,
+    "lastClaimed": 1723388711759,
+    "nextClaim": 1723417511759,
+    "referrals": [],
+    "referredBy": "1779796003",
+    "username": "Yusuf cengiz ceviz Yusuf cengiz ceviz",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_77.jpg"
+  },
+  {
+    "telegramId": "7194094289",
+    "points": 500,
+    "lastClaimed": 1722877670274,
+    "nextClaim": 1722906470274,
+    "referrals": [],
+    "referredBy": "560389277",
+    "username": "🔕"
+  },
+  {
+    "telegramId": "6596867760",
+    "points": 500,
+    "lastClaimed": 1722877685598,
+    "nextClaim": 1722906485598,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Kilincx"
+  },
+  {
+    "telegramId": "5801401117",
+    "points": 5000,
+    "lastClaimed": 1722878145076,
+    "nextClaim": 1722906945076,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Burak Sönmez",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_78.jpg"
+  },
+  {
+    "telegramId": "7411028632",
+    "points": 500,
+    "lastClaimed": 1722878233806,
+    "nextClaim": 1722907033806,
+    "referrals": [],
+    "referredBy": "5942618405",
+    "username": "Ordu 52"
+  },
+  {
+    "telegramId": "7467265664",
+    "points": 500,
+    "lastClaimed": 1722878250638,
+    "nextClaim": 1722907050638,
+    "referrals": [],
+    "referredBy": "5942618405",
+    "username": "Zeki Tışlı"
+  },
+  {
+    "telegramId": "7227599980",
+    "points": 5000,
+    "lastClaimed": 1722893541260,
+    "nextClaim": 1722922341260,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Erkan 🦴"
+  },
+  {
+    "telegramId": "700497683",
+    "points": 3500,
+    "lastClaimed": 1722878933428,
+    "nextClaim": 1722907733428,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "🦴 🦴"
+  },
+  {
+    "telegramId": "1504248772",
+    "points": 3500,
+    "lastClaimed": 1722879017256,
+    "nextClaim": 1722907817256,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Ahmet Cemle"
+  },
+  {
+    "telegramId": "1181139773",
+    "points": 18050,
+    "lastClaimed": 1724918967984,
+    "nextClaim": 1724947767984,
+    "referrals": [
+      "6653513479"
+    ],
+    "referredBy": "544353736",
+    "username": "Nihat 🦴",
+    "referralPoints": 50
+  },
+  {
+    "telegramId": "959579508",
+    "points": 35000,
+    "lastClaimed": 1725689131410,
+    "nextClaim": 1725717931410,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Furkan",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_79.jpg"
+  },
+  {
+    "telegramId": "268400695",
+    "points": 2000,
+    "lastClaimed": 1722879386353,
+    "nextClaim": 1722908186353,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Guy Fawkes",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_80.jpg"
+  },
+  {
+    "telegramId": "5896111185",
+    "points": 3500,
+    "lastClaimed": 1722879450349,
+    "nextClaim": 1722908250349,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Batuhan ÇAVDAR",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_81.jpg"
+  },
+  {
+    "telegramId": "5141432575",
+    "points": 37500,
+    "lastClaimed": 1725710654936,
+    "nextClaim": 1725739454936,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Ulaş Öztürk🦴"
+  },
+  {
+    "telegramId": "1106584001",
+    "points": 3500,
+    "lastClaimed": 1722879761278,
+    "nextClaim": 1722908561278,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "mustafa🦴 soylu",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_82.jpg"
+  },
+  {
+    "telegramId": "6653513479",
+    "points": 3500,
+    "lastClaimed": 1722880605357,
+    "nextClaim": 1722909405357,
+    "referrals": [],
+    "referredBy": "1181139773",
+    "username": "Halil Sarı"
+  },
+  {
+    "telegramId": "439780245",
+    "points": 6500,
+    "lastClaimed": 1723368299295,
+    "nextClaim": 1723397099295,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "E 🦴",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_83.jpg"
+  },
+  {
+    "telegramId": "1301187446",
+    "points": 1000,
+    "lastClaimed": 1723113639457,
+    "nextClaim": 1723142439457,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "İso",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_84.jpg"
+  },
+  {
+    "telegramId": "1004243055",
+    "points": 500,
+    "lastClaimed": 1722881844659,
+    "nextClaim": 1722910644659,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Y🦴"
+  },
+  {
+    "telegramId": "1538819609",
+    "points": 500,
+    "lastClaimed": 1722882496806,
+    "nextClaim": 1722911296806,
+    "referrals": [],
+    "referredBy": "1779796003",
+    "username": "narcosis86🦴",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_68.jpg"
+  },
+  {
+    "telegramId": "5677693216",
+    "points": 500,
+    "lastClaimed": 1722883641471,
+    "nextClaim": 1722912441471,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "sedat"
+  },
+  {
+    "telegramId": "1547661433",
+    "points": 3500,
+    "lastClaimed": 1722883727220,
+    "nextClaim": 1722912527220,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Baran ksm🦴",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_85.jpg"
+  },
+  {
+    "telegramId": "5155085960",
+    "points": 6000,
+    "lastClaimed": 1723033725343,
+    "nextClaim": 1723062525343,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "🔱",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_86.jpg"
+  },
+  {
+    "telegramId": "7199690841",
+    "points": 4000,
+    "lastClaimed": 1722927588058,
+    "nextClaim": 1722956388058,
+    "referrals": [],
+    "referredBy": "5942618405",
+    "username": "27249 Vad"
+  },
+  {
+    "telegramId": "5670317657",
+    "points": 5500,
+    "lastClaimed": 1723005071084,
+    "nextClaim": 1723033871084,
+    "referrals": [],
+    "referredBy": "",
+    "username": "🦴 @crytology154"
+  },
+  {
+    "telegramId": "6493455423",
+    "points": 5000,
+    "lastClaimed": 1722885018686,
+    "nextClaim": 1722913818686,
+    "referrals": [],
+    "referredBy": "5942618405",
+    "username": "mesut bayraktar"
+  },
+  {
+    "telegramId": "5897868995",
+    "points": 500,
+    "lastClaimed": 1722885303590,
+    "nextClaim": 1722914103590,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Alp"
+  },
+  {
+    "telegramId": "6660766032",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Mehmet Cengiz"
+  },
+  {
+    "telegramId": "741724321",
+    "points": 4000,
+    "lastClaimed": 1725554320826,
+    "nextClaim": 1725583120826,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "masterof souls"
+  },
+  {
+    "telegramId": "1524810861",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "İsmail"
+  },
+  {
+    "telegramId": "6414522683",
+    "points": 6500,
+    "lastClaimed": 1723048759770,
+    "nextClaim": 1723077559770,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Memet …"
+  },
+  {
+    "telegramId": "1102412058",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Ouzeker"
+  },
+  {
+    "telegramId": "1979926099",
+    "points": 4000,
+    "lastClaimed": 1723197892693,
+    "nextClaim": 1723226692693,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Mustafa Receb🦴"
+  },
+  {
+    "telegramId": "5101931686",
+    "points": 34500,
+    "lastClaimed": 1725637457843,
+    "nextClaim": 1725666257843,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Furkan🦴 Beldek"
+  },
+  {
+    "telegramId": "1434978403",
+    "points": 5500,
+    "lastClaimed": 1723002663729,
+    "nextClaim": 1723031463729,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "uğur can"
+  },
+  {
+    "telegramId": "972056559",
+    "points": 21500,
+    "lastClaimed": 1725377778581,
+    "nextClaim": 1725406578581,
+    "referrals": [
+      "7165358331",
+      "7073630703"
+    ],
+    "referredBy": "2116864358",
+    "username": "Fırat POLAT",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_87.jpg",
+    "referralPoints": 1500
+  },
+  {
+    "telegramId": "5382043373",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "ibrahim kunduz"
+  },
+  {
+    "telegramId": "822594297",
+    "points": 500,
+    "lastClaimed": 1722892883861,
+    "nextClaim": 1722921683861,
+    "referrals": [],
+    "referredBy": "2116864358",
+    "username": "UygarYunus",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_88.jpg"
+  },
+  {
+    "telegramId": "6518918739",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "𝙃𝘼𝙏𝘼𝙔'𝙇𝙄. 🇹🇷",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_89.jpg"
+  },
+  {
+    "telegramId": "7121963501",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Firoo Çiko"
+  },
+  {
+    "telegramId": "5704954349",
+    "points": 500,
+    "lastClaimed": 1722893474699,
+    "nextClaim": 1722922274699,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Ömer Faruk Yurt",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_90.jpg"
+  },
+  {
+    "telegramId": "5179125834",
+    "points": 2500,
+    "lastClaimed": 1722980689380,
+    "nextClaim": 1723009489380,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Ganjua 🦴",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_91.jpg"
+  },
+  {
+    "telegramId": "1546678789",
+    "points": 25000,
+    "lastClaimed": 1725720887181,
+    "nextClaim": 1725749687181,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Buğra Sönmezocak"
+  },
+  {
+    "telegramId": "6066950829",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Gitbasimdan",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_92.jpg"
+  },
+  {
+    "telegramId": "6802676025",
+    "points": 500,
+    "lastClaimed": 1722894458014,
+    "nextClaim": 1722923258014,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Drake MASTER"
+  },
+  {
+    "telegramId": "7165358331",
+    "points": 10500,
+    "lastClaimed": 1725050542629,
+    "nextClaim": 1725079342629,
+    "referrals": [],
+    "referredBy": "972056559",
+    "username": "Ahmet Polat"
+  },
+  {
+    "telegramId": "7073630703",
+    "points": 10500,
+    "lastClaimed": 1725052305882,
+    "nextClaim": 1725081105882,
+    "referrals": [],
+    "referredBy": "972056559",
+    "username": "Hatice"
+  },
+  {
+    "telegramId": "6482485995",
+    "points": 10500,
+    "lastClaimed": 1724199220685,
+    "nextClaim": 1724228020685,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "kutlu🦴"
+  },
+  {
+    "telegramId": "1683462727",
+    "points": 15000,
+    "lastClaimed": 1724986460171,
+    "nextClaim": 1725015260171,
+    "referrals": [],
+    "referredBy": "1083317902",
+    "username": "Seyit",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_93.jpg"
+  },
+  {
+    "telegramId": "5630198535",
+    "points": 2000,
+    "lastClaimed": 1722896244811,
+    "nextClaim": 1722925044811,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "$Bccoin"
+  },
+  {
+    "telegramId": "7494574918",
+    "points": 5000,
+    "lastClaimed": 1722897138777,
+    "nextClaim": 1722925938777,
+    "referrals": [],
+    "referredBy": "1779796003",
+    "username": "Raki Balboa"
+  },
+  {
+    "telegramId": "1033253175",
+    "points": 9500,
+    "lastClaimed": 1724056113583,
+    "nextClaim": 1724084913583,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Ali"
+  },
+  {
+    "telegramId": "6259771670",
+    "points": 2000,
+    "lastClaimed": 1724142864252,
+    "nextClaim": 1724171664252,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Zooteknist Vet. Teknikeri"
+  },
+  {
+    "telegramId": "1758915209",
+    "points": 7500,
+    "lastClaimed": 1724158377983,
+    "nextClaim": 1724187177983,
+    "referrals": [],
+    "referredBy": "1779796003",
+    "username": "Mehmet Türkoğlu",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_94.jpg"
+  },
+  {
+    "telegramId": "786246516",
+    "points": 500,
+    "lastClaimed": 1722900439951,
+    "nextClaim": 1722929239951,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Emre",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_95.jpg"
+  },
+  {
+    "telegramId": "6255070905",
+    "points": 7000,
+    "lastClaimed": 1724325081720,
+    "nextClaim": 1724353881720,
+    "referrals": [],
+    "referredBy": "2116864358",
+    "username": "Berkecan57"
+  },
+  {
+    "telegramId": "1177283586",
+    "points": 500,
+    "lastClaimed": 1722904990551,
+    "nextClaim": 1722933790551,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Hidayet",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_96.jpg"
+  },
+  {
+    "telegramId": "1003828591",
+    "points": 2000,
+    "lastClaimed": 1722906249994,
+    "nextClaim": 1722935049994,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Okan",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_97.jpg"
+  },
+  {
+    "telegramId": "5171589799",
+    "points": 500,
+    "lastClaimed": 1722907831249,
+    "nextClaim": 1722936631249,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Kaan"
+  },
+  {
+    "telegramId": "5886125542",
+    "points": 500,
+    "lastClaimed": 1722916383060,
+    "nextClaim": 1722945183060,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Woltaj Woltaj"
+  },
+  {
+    "telegramId": "6122225073",
+    "points": 5000,
+    "lastClaimed": 1722920975011,
+    "nextClaim": 1722949775011,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Furkan",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_98.jpg"
+  },
+  {
+    "telegramId": "1075488185",
+    "points": 500,
+    "lastClaimed": 1722922858241,
+    "nextClaim": 1722951658241,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Berat gülcan"
+  },
+  {
+    "telegramId": "926076002",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "2116864358",
+    "username": "Dilara"
+  },
+  {
+    "telegramId": "1853567263",
+    "points": 3500,
+    "lastClaimed": 1723495749286,
+    "nextClaim": 1723524549286,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Yusuf"
+  },
+  {
+    "telegramId": "6623710875",
+    "points": 500,
+    "lastClaimed": 1722933443315,
+    "nextClaim": 1722962243315,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "."
+  },
+  {
+    "telegramId": "6850268188",
+    "points": 500,
+    "lastClaimed": 1722935781004,
+    "nextClaim": 1722964581004,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "koray kesen"
+  },
+  {
+    "telegramId": "5652211519",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "74041"
+  },
+  {
+    "telegramId": "1144307438",
+    "points": 500,
+    "lastClaimed": 1722936282016,
+    "nextClaim": 1722965082016,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Ramazan Aslan",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_99.jpg"
+  },
+  {
+    "telegramId": "5248535851",
+    "points": 1500,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "2116864358",
+    "username": "Scheria",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_100.jpg"
+  },
+  {
+    "telegramId": "1224322322",
+    "points": 4000,
+    "lastClaimed": 1723194265368,
+    "nextClaim": 1723223065368,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Gemix",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_101.jpg"
+  },
+  {
+    "telegramId": "1120491887",
+    "points": 16000,
+    "lastClaimed": 1725719697868,
+    "nextClaim": 1725748497868,
+    "referrals": [],
+    "referredBy": "1074746865",
+    "username": "Emir"
+  },
+  {
+    "telegramId": "5957346072",
+    "points": 500,
+    "lastClaimed": 1722948996533,
+    "nextClaim": 1722977796533,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Arda Yorulmaz"
+  },
+  {
+    "telegramId": "7236575303",
+    "points": 2550,
+    "lastClaimed": 1723033608353,
+    "nextClaim": 1723062408353,
+    "referrals": [
+      "7201722480"
+    ],
+    "referredBy": "544353736",
+    "username": "Derya Doğan",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_102.jpg",
+    "referralPoints": 50
+  },
+  {
+    "telegramId": "7201722480",
+    "points": 500,
+    "lastClaimed": 1722953010498,
+    "nextClaim": 1722981810498,
+    "referrals": [],
+    "referredBy": "7236575303",
+    "username": "Samir Muhammet Doğan",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_103.jpg"
+  },
+  {
+    "telegramId": "1237695195",
+    "points": 500,
+    "lastClaimed": 1722953822416,
+    "nextClaim": 1722982622416,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Erdoğan Arıkan",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_104.jpg"
+  },
+  {
+    "telegramId": "6652903607",
+    "points": 10500,
+    "lastClaimed": 1725720852406,
+    "nextClaim": 1725749652406,
+    "referrals": [],
+    "referredBy": "",
+    "username": "دایــــــم🤍",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_105.jpg"
+  },
+  {
+    "telegramId": "6381094285",
+    "points": 6000,
+    "lastClaimed": 1723034394167,
+    "nextClaim": 1723063194167,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Burak Ç"
+  },
+  {
+    "telegramId": "5852182927",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "5081174437",
+    "username": "H4ma🖤 H4ma",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_106.jpg"
+  },
+  {
+    "telegramId": "1261889155",
+    "points": 2000,
+    "lastClaimed": 1722955484403,
+    "nextClaim": 1722984284403,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "X10",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_107.jpg"
+  },
+  {
+    "telegramId": "1500129873",
+    "points": 500,
+    "lastClaimed": 1722956767092,
+    "nextClaim": 1722985567092,
+    "referrals": [],
+    "referredBy": "2116864358",
+    "username": "Lordexx",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_108.jpg"
+  },
+  {
+    "telegramId": "5065667013",
+    "points": 32500,
+    "lastClaimed": 1725728731558,
+    "nextClaim": 1725757531558,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Selahaddin",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_109.jpg"
+  },
+  {
+    "telegramId": "2083145373",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "1075155043",
+    "username": "asım"
+  },
+  {
+    "telegramId": "6990799938",
+    "points": 500,
+    "lastClaimed": 1722962431675,
+    "nextClaim": 1722991231675,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Muhammed Yokuş"
+  },
+  {
+    "telegramId": "5610877326",
+    "points": 500,
+    "lastClaimed": 1722962773491,
+    "nextClaim": 1722991573491,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "hayır"
+  },
+  {
+    "telegramId": "6914461683",
+    "points": 500,
+    "lastClaimed": 1722962902130,
+    "nextClaim": 1722991702130,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Cotton"
+  },
+  {
+    "telegramId": "1328742930",
+    "points": 1000,
+    "lastClaimed": 1723119538829,
+    "nextClaim": 1723148338829,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Furkan Dündar",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_110.jpg"
+  },
+  {
+    "telegramId": "416771253",
+    "points": 32000,
+    "lastClaimed": 1725710223287,
+    "nextClaim": 1725739023287,
+    "referrals": [],
+    "referredBy": "767027120",
+    "username": "umtcnyd",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_111.jpg"
+  },
+  {
+    "telegramId": "1675221492",
+    "points": 1500,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Fatih turkmn"
+  },
+  {
+    "telegramId": "7297885391",
+    "points": 1000,
+    "lastClaimed": 1723478299026,
+    "nextClaim": 1723507099026,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Zahide Büte"
+  },
+  {
+    "telegramId": "1066779668",
+    "points": 42925,
+    "lastClaimed": 1725728671995,
+    "nextClaim": 1725757471995,
+    "referrals": [
+      "6613108574",
+      "7107818318",
+      "819174860",
+      "1030240803",
+      "6910274589",
+      "1075298820",
+      "6963238763"
+    ],
+    "referredBy": "",
+    "username": "Rüzgar",
+    "referralPoints": 6925
+  },
+  {
+    "telegramId": "7466616065",
+    "points": 6000,
+    "lastClaimed": 1723652455479,
+    "nextClaim": 1723681255479,
+    "referrals": [],
+    "referredBy": "1066779668l",
+    "username": "Rüzgar Demir"
+  },
+  {
+    "telegramId": "6613108574",
+    "points": 32500,
+    "lastClaimed": 1725736173803,
+    "nextClaim": 1725764973803,
+    "referrals": [],
+    "referredBy": "1066779668",
+    "username": "Snrz"
+  },
+  {
+    "telegramId": "7107818318",
+    "points": 26500,
+    "lastClaimed": 1725721488033,
+    "nextClaim": 1725750288033,
+    "referrals": [],
+    "referredBy": "1066779668",
+    "username": "ilhan Tucer"
+  },
+  {
+    "telegramId": "819174860",
+    "points": 500,
+    "lastClaimed": 1722978617480,
+    "nextClaim": 1723007417480,
+    "referrals": [],
+    "referredBy": "1066779668",
+    "username": "Dilek"
+  },
+  {
+    "telegramId": "1030240803",
+    "points": 7750,
+    "lastClaimed": 1725625849116,
+    "nextClaim": 1725654649116,
+    "referrals": [
+      "1634647900",
+      "6707962395",
+      "6692661642"
+    ],
+    "referredBy": "1066779668",
+    "username": "Umut önder Yerlikaya",
+    "referralPoints": 250
+  },
+  {
+    "telegramId": "6910274589",
+    "points": 13000,
+    "lastClaimed": 1724079988402,
+    "nextClaim": 1724108788402,
+    "referrals": [],
+    "referredBy": "1066779668",
+    "username": "Ramazan Yıldız",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_114.jpg"
+  },
+  {
+    "telegramId": "1634647900",
+    "points": 1500,
+    "lastClaimed": 1723329619490,
+    "nextClaim": 1723358419490,
+    "referrals": [],
+    "referredBy": "1030240803",
+    "username": "Burak Türesin"
+  },
+  {
+    "telegramId": "1454827437",
+    "points": 2000,
+    "lastClaimed": 1722981019544,
+    "nextClaim": 1723009819544,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "😍😍😎😎🚀🚀🚀🚀🚀"
+  },
+  {
+    "telegramId": "6085145304",
+    "points": 26000,
+    "lastClaimed": 1725641527588,
+    "nextClaim": 1725670327588,
+    "referrals": [],
+    "referredBy": "767027120",
+    "username": "Deniz Ayebe🦴"
+  },
+  {
+    "telegramId": "6218268971",
+    "points": 1500,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Doğukan",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_115.jpg"
+  },
+  {
+    "telegramId": "1143470389",
+    "points": 4500,
+    "lastClaimed": 1723441581079,
+    "nextClaim": 1723470381079,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Ali Çam",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_116.jpg"
+  },
+  {
+    "telegramId": "6707962395",
+    "points": 500,
+    "lastClaimed": 1723008148377,
+    "nextClaim": 1723036948377,
+    "referrals": [],
+    "referredBy": "1030240803",
+    "username": "Gülşen"
+  },
+  {
+    "telegramId": "6762367374",
+    "points": 500,
+    "lastClaimed": 1723011747276,
+    "nextClaim": 1723040547276,
+    "referrals": [],
+    "referredBy": "",
+    "username": "doge 🦴 babas",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_117.jpg"
+  },
+  {
+    "telegramId": "1075298820",
+    "points": 2500,
+    "lastClaimed": 1723132019548,
+    "nextClaim": 1723160819548,
+    "referrals": [],
+    "referredBy": "1066779668",
+    "username": "Bedri",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_118.jpg"
+  },
+  {
+    "telegramId": "6963238763",
+    "points": 500,
+    "lastClaimed": 1723012914177,
+    "nextClaim": 1723041714177,
+    "referrals": [],
+    "referredBy": "1066779668",
+    "username": "Paşa"
+  },
+  {
+    "telegramId": "714464029",
+    "points": 500,
+    "lastClaimed": 1723014260617,
+    "nextClaim": 1723043060617,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Kyzee",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_119.jpg"
+  },
+  {
+    "telegramId": "6692661642",
+    "points": 500,
+    "lastClaimed": 1723017276996,
+    "nextClaim": 1723046076996,
+    "referrals": [],
+    "referredBy": "1030240803",
+    "username": "deniz cantürk"
+  },
+  {
+    "telegramId": "2027144698",
+    "points": 2000,
+    "lastClaimed": 1723017315527,
+    "nextClaim": 1723046115527,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Umut"
+  },
+  {
+    "telegramId": "843864186",
+    "points": 2500,
+    "lastClaimed": 1723716443309,
+    "nextClaim": 1723745243309,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Berkay Arı"
+  },
+  {
+    "telegramId": "6832215494",
+    "points": 3550,
+    "lastClaimed": 1725137091899,
+    "nextClaim": 1725165891899,
+    "referrals": [
+      "1257359782"
+    ],
+    "referredBy": "544353736",
+    "username": "Berk",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_120.jpg",
+    "referralPoints": 50
+  },
+  {
+    "telegramId": "5949959150",
+    "points": 500,
+    "lastClaimed": 1723040243632,
+    "nextClaim": 1723069043632,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Amir",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_121.jpg"
+  },
+  {
+    "telegramId": "1406125197",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Acx🦴"
+  },
+  {
+    "telegramId": "1145970169",
+    "points": 5500,
+    "lastClaimed": 1723136689759,
+    "nextClaim": 1723165489759,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Brkyzc 🦴"
+  },
+  {
+    "telegramId": "1346774472",
+    "points": 1000,
+    "lastClaimed": 1723102119703,
+    "nextClaim": 1723130919703,
+    "referrals": [],
+    "referredBy": "7128255786",
+    "username": "Emre"
+  },
+  {
+    "telegramId": "5797789213",
+    "points": 3000,
+    "lastClaimed": 1725014305323,
+    "nextClaim": 1725043105323,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Uqurd D"
+  },
+  {
+    "telegramId": "999386233",
+    "points": 500,
+    "lastClaimed": 1723070664468,
+    "nextClaim": 1723099464468,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Batuhwn"
+  },
+  {
+    "telegramId": "972099514",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "767027120",
+    "username": "M"
+  },
+  {
+    "telegramId": "1977055730",
+    "points": 32000,
+    "lastClaimed": 1725719396492,
+    "nextClaim": 1725748196492,
+    "referrals": [],
+    "referredBy": "767027120",
+    "username": "Fero 903🦴"
+  },
+  {
+    "telegramId": "1964037165",
+    "points": 500,
+    "lastClaimed": 1723102330726,
+    "nextClaim": 1723131130726,
+    "referrals": [],
+    "referredBy": "767027120",
+    "username": "👑UFUK👑",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_122.jpg"
+  },
+  {
+    "telegramId": "1817355873",
+    "points": 1500,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Hasan Mutluluk"
+  },
+  {
+    "telegramId": "1130546329",
+    "points": 1500,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "767027120",
+    "username": "Kadir🦴"
+  },
+  {
+    "telegramId": "1320460060",
+    "points": 2000,
+    "lastClaimed": 1723354745600,
+    "nextClaim": 1723383545600,
+    "referrals": [],
+    "referredBy": "767027120",
+    "username": "ILKIN🦴",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_123.jpg"
+  },
+  {
+    "telegramId": "914795796",
+    "points": 4000,
+    "lastClaimed": 1723722475733,
+    "nextClaim": 1723751275733,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Batuhn"
+  },
+  {
+    "telegramId": "1083866625",
+    "points": 500,
+    "lastClaimed": 1723144133711,
+    "nextClaim": 1723172933711,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "emir"
+  },
+  {
+    "telegramId": "1037849977",
+    "points": 5000,
+    "lastClaimed": 1723200054892,
+    "nextClaim": 1723228854892,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Umut🦴",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_124.jpg"
+  },
+  {
+    "telegramId": "756253726",
+    "points": 5500,
+    "lastClaimed": 1723655752643,
+    "nextClaim": 1723684552643,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "꧁࿇ K̶A̶R̶M̶A̶ ࿇꧂",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_125.jpg"
+  },
+  {
+    "telegramId": "5566903943",
+    "points": 4000,
+    "lastClaimed": 1723443770384,
+    "nextClaim": 1723472570384,
+    "referrals": [],
+    "referredBy": "767027120",
+    "username": "Ahmet Özkan🦴"
+  },
+  {
+    "telegramId": "6315567846",
+    "points": 17500,
+    "lastClaimed": 1725262124089,
+    "nextClaim": 1725290924089,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Erebos"
+  },
+  {
+    "telegramId": "6909310301",
+    "points": 1500,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Admm Cn"
+  },
+  {
+    "telegramId": "1291466632",
+    "points": 500,
+    "lastClaimed": 1723327716153,
+    "nextClaim": 1723356516153,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Murat",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_126.jpg"
+  },
+  {
+    "telegramId": "6662556457",
+    "points": 6000,
+    "lastClaimed": 1724732743555,
+    "nextClaim": 1724761543555,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Hakan Dogan"
+  },
+  {
+    "telegramId": "1908082200",
+    "points": 20000,
+    "lastClaimed": 1725634007597,
+    "nextClaim": 1725662807597,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Danoo Mzurii",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_127.jpg"
+  },
+  {
+    "telegramId": "5568208657",
+    "points": 5000,
+    "lastClaimed": 1723429999634,
+    "nextClaim": 1723458799634,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Tkctr"
+  },
+  {
+    "telegramId": "5854077273",
+    "points": 2500,
+    "lastClaimed": 1723489801279,
+    "nextClaim": 1723518601279,
+    "referrals": [],
+    "referredBy": "767027120",
+    "username": "Sıla Turan"
+  },
+  {
+    "telegramId": "5879629788",
+    "points": 1500,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "767027120",
+    "username": "Küskün baba",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_129.jpg"
+  },
+  {
+    "telegramId": "5984897631",
+    "points": 500,
+    "lastClaimed": 1723453320207,
+    "nextClaim": 1723482120207,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Natiq"
+  },
+  {
+    "telegramId": "1261081848",
+    "points": 1500,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Yunus Ozkahraman"
+  },
+  {
+    "telegramId": "890771193",
+    "points": 4500,
+    "lastClaimed": 1723964616702,
+    "nextClaim": 1723993416702,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Yunus Türk",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_130.jpg"
+  },
+  {
+    "telegramId": "2129886251",
+    "points": 3500,
+    "lastClaimed": 1723563242923,
+    "nextClaim": 1723592042923,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Ömer"
+  },
+  {
+    "telegramId": "1154173753",
+    "points": 500,
+    "lastClaimed": 1723565836971,
+    "nextClaim": 1723594636971,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Виктор Павлович"
+  },
+  {
+    "telegramId": "7144831198",
+    "points": 500,
+    "lastClaimed": 1723584194165,
+    "nextClaim": 1723612994165,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "36118"
+  },
+  {
+    "telegramId": "1411971331",
+    "points": 500,
+    "lastClaimed": 1723624314923,
+    "nextClaim": 1723653114923,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "H@K@N"
+  },
+  {
+    "telegramId": "5554482429",
+    "points": 21000,
+    "lastClaimed": 1725598287036,
+    "nextClaim": 1725627087036,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Hasan"
+  },
+  {
+    "telegramId": "579665064",
+    "points": 8000,
+    "lastClaimed": 1725733241008,
+    "nextClaim": 1725762041008,
+    "referrals": [],
+    "referredBy": "",
+    "username": "arkan",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_131.jpg"
+  },
+  {
+    "telegramId": "1005119947",
+    "points": 5000,
+    "lastClaimed": 1723756184437,
+    "nextClaim": 1723784984437,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Şükrü",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_132.jpg"
+  },
+  {
+    "telegramId": "5679393598",
+    "points": 3500,
+    "lastClaimed": 1723819982543,
+    "nextClaim": 1723848782543,
+    "referrals": [],
+    "referredBy": "384400162",
+    "username": "Nechir💎",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_134.jpg"
+  },
+  {
+    "telegramId": "684112875",
+    "points": 500,
+    "lastClaimed": 1723827650876,
+    "nextClaim": 1723856450876,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Mukhls Bargiran",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_135.jpg"
+  },
+  {
+    "telegramId": "5581331072",
+    "points": 500,
+    "lastClaimed": 1723925341836,
+    "nextClaim": 1723954141836,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Kadir Cobann",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_136.jpg"
+  },
+  {
+    "telegramId": "1553394976",
+    "points": 5000,
+    "lastClaimed": 1724047956845,
+    "nextClaim": 1724076756845,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Eren KARAMAN"
+  },
+  {
+    "telegramId": "2119648342",
+    "points": 500,
+    "lastClaimed": 1724079342543,
+    "nextClaim": 1724108142543,
+    "referrals": [],
+    "referredBy": "7231215880",
+    "username": "deceitful"
+  },
+  {
+    "telegramId": "6421343161",
+    "points": 2150,
+    "lastClaimed": 1724091528411,
+    "nextClaim": 1724120328411,
+    "referrals": [
+      "1020302705"
+    ],
+    "referredBy": "544353736",
+    "username": "Yunus Emre Yılmaz",
+    "referralPoints": 1650
+  },
+  {
+    "telegramId": "1020302705",
+    "points": 21000,
+    "lastClaimed": 1725735138450,
+    "nextClaim": 1725763938450,
+    "referrals": [],
+    "referredBy": "6421343161",
+    "username": "Adem Yılmaz",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_137.jpg"
+  },
+  {
+    "telegramId": "965550235",
+    "points": 4500,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Buğra Duran"
+  },
+  {
+    "telegramId": "6738263171",
+    "points": 500,
+    "lastClaimed": 1724193635331,
+    "nextClaim": 1724222435331,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Halil"
+  },
+  {
+    "telegramId": "717250301",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Hasan Kaplan"
+  },
+  {
+    "telegramId": "umi.min.js",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": []
+  },
+  {
+    "telegramId": "5974712328",
+    "points": 500,
+    "lastClaimed": 1724589088514,
+    "nextClaim": 1724617888514,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "serdar taşçı",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_140.jpg"
+  },
+  {
+    "telegramId": "5443681829",
+    "points": 4500,
+    "lastClaimed": 1725204598006,
+    "nextClaim": 1725233398006,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Mustafaa"
+  },
+  {
+    "telegramId": "1941765488",
+    "points": 5000,
+    "lastClaimed": 1724713454747,
+    "nextClaim": 1724742254747,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Kim"
+  },
+  {
+    "telegramId": "1181758050",
+    "points": 500,
+    "lastClaimed": 1725093284459,
+    "nextClaim": 1725122084459,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "."
+  },
+  {
+    "telegramId": "845585920",
+    "points": 5000,
+    "lastClaimed": 1725119905485,
+    "nextClaim": 1725148705485,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "caglar",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_141.jpg"
+  },
+  {
+    "telegramId": "514600608",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "DevLife"
+  },
+  {
+    "telegramId": "6906011170",
+    "points": 500,
+    "lastClaimed": 1725170661460,
+    "nextClaim": 1725199461460,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Zeynep Doğan Dogan",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_142.jpg"
+  },
+  {
+    "telegramId": "6315918958",
+    "points": 3500,
+    "lastClaimed": 1725278022999,
+    "nextClaim": 1725306822999,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Muharrem Köseoğlu"
+  },
+  {
+    "telegramId": "1257359782",
+    "points": 500,
+    "lastClaimed": 1725223922562,
+    "nextClaim": 1725252722562,
+    "referrals": [],
+    "referredBy": "6832215494",
+    "username": "Berkan 🍅",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_143.jpg"
+  },
+  {
+    "telegramId": "2034477217",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "",
+    "username": "Nahid 🦉 🐼 🍅 Hesenov",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_144.jpg"
+  },
+  {
+    "telegramId": "5430535345",
+    "points": 3500,
+    "lastClaimed": 1725375019096,
+    "nextClaim": 1725403819096,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Samurai",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_145.jpg"
+  },
+  {
+    "telegramId": "6190741727",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "5209484985",
+    "username": "Sudenaz",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_146.jpg"
+  },
+  {
+    "telegramId": "7206626928",
+    "points": 0,
+    "lastClaimed": 0,
+    "nextClaim": 0,
+    "referrals": [],
+    "referredBy": "520948498",
+    "username": "Ecr",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_147.jpg"
+  },
+  {
+    "telegramId": "5290310113",
+    "points": 500,
+    "lastClaimed": 1725398358678,
+    "nextClaim": 1725427158678,
+    "referrals": [],
+    "referredBy": "520948498",
+    "username": "Güleser",
+    "profilePhoto": "https://api.telegram.org/file/bot7338660402:AAG0YEtzZ2lPUcc2yx85VgyDUqq433-woJs/photos/file_148.jpg"
+  },
+  {
+    "telegramId": "1078000492",
+    "points": 3500,
+    "lastClaimed": 1725561241947,
+    "nextClaim": 1725590041947,
+    "referrals": [],
+    "referredBy": "544353736",
+    "username": "Kaan"
+  }
+]

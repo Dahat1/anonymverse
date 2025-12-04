@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <title>Anonymverse</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/siimple-icons/siimple-icons.css" />
+    <link rel="stylesheet" href="style.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+    <canvas id="matrixCanvas"></canvas>
+    <div class="container" id="space-section">
+        <div class="space-rank-container">
+            <div class="space-rank-info" id="space-rank-info">
+                <img src="pictures/newbie.png" alt="Rank Logo" id="space-rank-logo" class="space-rank-logo">
+                <div class="space-rank-details">
+                    <span class="space-rank-name" id="space-rank-name">Newbie Hacker</span>
+                    <span class="space-rank-position" id="space-rank-position" style="color: red;">#1000</span>
+                    <span class="space-next-rank-info" id="space-next-rank-info">
+                        +9500 left for Amateur Hacker <img src="pictures/amateur.png" alt="Next Rank Logo" class="space-next-rank-logo">
+                    </span>
+                </div>
+            </div>
+        </div>
+        <div class="logo">
+            <img src="pictures/logo.png" alt="Logo">
+        </div>
+        <div class="greeting">
+            <span class="wave">👋</span>
+            <span class="username" id="username"></span>
+        </div>
+        <div class="balance">
+            <span>Your balance</span>
+            <div class="balance-value">
+                <i class="si si-wallet icon"></i>
+                <span id="points">0</span>
+            </div>
+            <div id="claim-timer" class="timer">
+                <button class="claim-btn" onclick="claimPoints()">Collect +500 Points <i class="si si-gift"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <div class="container" id="invite-section" style="display: none;">
+        <div class="header">
+            <i class="si si-user-plus icon"></i>
+            <span class="title">Invite</span>
+        </div>
+        <div class="earned">
+            <span>Earned from referrals</span>
+            <div class="earned-value">
+                <i class="si si-wallet icon"></i>
+                <span id="earned-points">0</span>
+            </div>
+            <button class="invite-btn">Invite friends</button>
+            <span class="referral-info">Get 10% from your friends + 5% from their referrals + 2.5% from their referrals</span>
+        </div>
+        <div class="referrals">
+            <div class="referral-header">
+                <span id="friends-count">0 Friends</span>
+                <span id="referrals-count">0 Referrals</span>
+            </div>
+            <div class="referral-list" id="referral-list">
+                <span class="no-referrals">We haven't found any users that joined with your invite. Invite to receive points!</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="container" id="task-section" style="display: none;">
+        <div class="header">
+            <i class="si si-notepad icon"></i>
+            <span class="title">Task</span>
+        </div>
+        <div class="task-list" id="task-list">
+            <div class="task-item">
+                <div class="task-icon-container">
+                    <img src="pictures/twitter.png" alt="Twitter Logo" class="task-logo">
+                </div>
+                <div class="task-content">
+                    <span class="task-title">Follow our Twitter</span>
+                    <span class="task-points">+3000</span>
+                </div>
+                <div class="task-action">
+                    <a href="https://twitter.com/anonymverse" target="_blank" onclick="completeTask('task1')" class="perform-btn">Perform ></a>
+                </div>
+            </div>
+            <div class="task-item">
+                <div class="task-icon-container">
+                    <img src="pictures/telegram.png" alt="Telegram Logo" class="task-logo">
+                </div>
+                <div class="task-content">
+                    <span class="task-title">Join our Telegram Channel</span>
+                    <span class="task-points">+3000</span>
+                </div>
+                <div class="task-action">
+                    <a href="https://t.me/anonymverse" target="_blank" onclick="completeTask('task2')" class="perform-btn">Perform ></a>
+                </div>
+            </div>
+            <div class="task-item">
+                <div class="task-icon-container">
+                    <img src="pictures/telegram.png" alt="Telegram Logo" class="task-logo">
+                </div>
+                <div class="task-content">
+                    <span class="task-title">Join Our Chat</span>
+                    <span class="task-points">+3000</span>
+                </div>
+                <div class="task-action">
+                    <a href="https://t.me/anonymversechat" target="_blank" onclick="completeTask('task3')" class="perform-btn">Perform ></a>
+                </div>
+            </div>
+            <div class="task-item">
+                <div class="task-icon-container">
+                    <i class="si si-user task-icon"></i>
+                    <span class="task-icon-overlay">5</span>
+                </div>
+                <div class="task-content">
+                    <span class="task-title">Invite 5 friends</span>
+                    <span class="task-points">+1000</span>
+                </div>
+            </div>
+            <div class="task-item">
+                <div class="task-icon-container">
+                    <i class="si si-user task-icon"></i>
+                    <span class="task-icon-overlay">15</span>
+                </div>
+                <div class="task-content">
+                    <span class="task-title">Invite 15 friends</span>
+                    <span class="task-points">+2500</span>
+                </div>
+            </div>
+            <div class="task-item">
+                <div class="task-icon-container">
+                    <i class="si si-user task-icon"></i>
+                    <span class="task-icon-overlay">25</span>
+                </div>
+                <div class="task-content">
+                    <span class="task-title">Invite 25 friends</span>
+                    <span class="task-points">+5000</span>
+                </div>
+            </div>
+            <div class="task-item">
+                <div class="task-icon-container">
+                    <i class="si si-user task-icon"></i>
+                    <span class="task-icon-overlay">50</span>
+                </div>
+                <div class="task-content">
+                    <span class="task-title">Invite 50 friends</span>
+                    <span class="task-points">+10000</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Newbie Hacker Sekmesi -->
+    <div class="container" id="leaderboard-section" style="display: none;">
+        <div class="header">
+            <i class="si si-chart-bar icon"></i>
+            <span class="title">Newbie Hacker</span>
+        </div>
+        <div class="content-section leaderboard-content" id="leaderboard-content">
+            <div class="leaderboard-rank-card" id="leaderboard-user-rank-card">
+                <img src="pictures/newbie.png" alt="Newbie Hacker Logo" class="leaderboard-rank-logo">
+                <span class="leaderboard-rank-position">0/10K</span>
+                <span class="navigation-arrow" id="to-amateur">></span> <!-- Amateur Hacker sekmesine geçiş -->
+            </div>
+            <div class="leaderboard-user-list" id="leaderboard-user-list">
+                <!-- Newbie Hacker Ligi'ndeki kullanıcılar burada gösterilecek -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Amateur Hacker Sekmesi -->
+    <div class="container" id="amateur-hacker-section" style="display: none;">
+        <div class="header">
+            <i class="si si-chart-bar icon"></i>
+            <span class="title">Amateur Hacker</span>
+        </div>
+        <div class="content-section leaderboard-content" id="amateur-hacker-content">
+            <span class="navigation-arrow" id="back-to-newbie"><</span> <!-- Newbie Hacker sekmesine geri dönüş -->
+            <div class="amateur-hacker-rank-card" id="amateur-hacker-rank-card">
+                <img src="pictures/amateur.png" alt="Amateur Hacker Logo" class="amateur-hacker-rank-logo">
+                <span class="amateur-hacker-rank-position">From 10K points</span>
+                <span class="navigation-arrow" id="to-basic">></span> <!-- Basic Hacker sekmesine geçiş -->
+            </div>
+            <div class="amateur-hacker-user-list" id="amateur-hacker-user-list">
+                <!-- Amateur Hacker Ligi'ndeki kullanıcılar burada gösterilecek -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Basic Hacker Sekmesi -->
+    <div class="container" id="basic-hacker-section" style="display: none;">
+        <div class="header">
+            <i class="si si-chart-bar icon"></i>
+            <span class="title">Basic Hacker</span>
+        </div>
+        <div class="content-section leaderboard-content" id="basic-hacker-content">
+            <span class="navigation-arrow" id="back-to-amateur"><</span> <!-- Amateur Hacker sekmesine geri dönüş -->
+            <div class="basic-hacker-rank-card" id="basic-hacker-rank-card">
+                <img src="pictures/basic.png" alt="Basic Hacker Logo" class="basic-hacker-rank-logo">
+                <span class="basic-hacker-rank-position">From 50K points</span>
+                <span class="navigation-arrow" id="to-advanced">></span> <!-- Advanced Hacker sekmesine geçiş -->
+            </div>
+            <div class="basic-hacker-user-list" id="basic-hacker-user-list">
+                <!-- Basic Hacker Ligi'ndeki kullanıcılar burada gösterilecek -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Advanced Hacker Sekmesi -->
+    <div class="container" id="advanced-hacker-section" style="display: none;">
+        <div class="header">
+            <i class="si si-chart-bar icon"></i>
+            <span class="title">Advanced Hacker</span>
+        </div>
+        <div class="content-section leaderboard-content" id="advanced-hacker-content">
+            <span class="navigation-arrow" id="back-to-basic"><</span> <!-- Basic Hacker sekmesine geri dönüş -->
+            <div class="advanced-hacker-rank-card" id="advanced-hacker-rank-card">
+                <img src="pictures/advanced.png" alt="Advanced Hacker Logo" class="advanced-hacker-rank-logo">
+                <span class="advanced-hacker-rank-position">From 100K points</span>
+                <span class="navigation-arrow" id="to-expert">></span> <!-- Expert Hacker sekmesine geçiş -->
+            </div>
+            <div class="advanced-hacker-user-list" id="advanced-hacker-user-list">
+                <!-- Advanced Hacker Ligi'ndeki kullanıcılar burada gösterilecek -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Expert Hacker Sekmesi -->
+    <div class="container" id="expert-hacker-section" style="display: none;">
+        <div class="header">
+            <i class="si si-chart-bar icon"></i>
+            <span class="title">Expert Hacker</span>
+        </div>
+        <div class="content-section leaderboard-content" id="expert-hacker-content">
+            <span class="navigation-arrow" id="back-to-advanced"><</span> <!-- Advanced Hacker sekmesine geri dönüş -->
+            <div class="expert-hacker-rank-card" id="expert-hacker-rank-card">
+                <img src="pictures/expert.png" alt="Expert Hacker Logo" class="expert-hacker-rank-logo">
+                <span class="expert-hacker-rank-position">From 500K points</span>
+                <span class="navigation-arrow" id="to-anonymous">></span> <!-- Anonymous sekmesine geçiş -->
+            </div>
+            <div class="expert-hacker-user-list" id="expert-hacker-user-list">
+                <!-- Expert Hacker Ligi'ndeki kullanıcılar burada gösterilecek -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Anonymous Sekmesi -->
+    <div class="container" id="anonymous-hacker-section" style="display: none;">
+        <div class="header">
+            <i class="si si-chart-bar icon"></i>
+            <span class="title">Anonymous</span>
+        </div>
+        <div class="content-section leaderboard-content" id="anonymous-hacker-content">
+            <span class="navigation-arrow" id="back-to-expert"><</span> <!-- Expert Hacker sekmesine geri dönüş -->
+            <div class="anonymous-hacker-rank-card" id="anonymous-hacker-rank-card">
+                <img src="pictures/anonymous.png" alt="Anonymous Logo" class="anonymous-hacker-rank-logo">
+                <span class="anonymous-hacker-rank-position">1 Million+ points</span>
+            </div>
+            <div class="anonymous-user-list" id="anonymous-user-list">
+                <!-- Anonymous Ligi'ndeki kullanıcılar burada gösterilecek -->
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="container" id="store-section" style="display: none;">
+        <div class="header">
+            <i class="si si-cart icon"></i>
+            <span class="title">Store</span>
+        </div>
+        <div class="content-section">
+            <img src="pictures/marketplace.png" alt="Store picture" class="store-picture">
+            <div class="store-content">COMING SOON!</div>
+            <div class="store-text">
+                <p>We are Anonymous. We are a legion.</p>
+                <p>We do not forgive. We do not forget.</p>
+                <p>Expect us!</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="navigation">
+        <button class="nav-btn" id="space-btn">
+            <i class="si si-home icon"></i>
+            <div class="text">Space</div>
+        </button>
+        <button class="nav-btn" id="task-btn">
+            <i class="si si-notepad icon"></i>
+            <div class="text">Task</div>
+        </button>
+        <button class="nav-btn" id="invite-btn">
+            <i class="si si-user-plus icon"></i>
+            <div class="text">Invite</div>
+        </button>
+        <button class="nav-btn" id="leaderboard-btn">
+            <i class="si si-chart-bar icon"></i>
+            <div class="text">Activity</div>
+        </button>
+        <button class="nav-btn" id="store-btn">
+            <i class="si si-cart icon"></i>
+            <div class="text">Store</div>
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="matrix.js"></script>
+</body>
+</html>
